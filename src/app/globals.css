@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F5F5F5;
+  --primary: #5DADE2;
+  --accent: #A3E4D7;
+}
+
+html, body, :root {
+  height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: #111827;
+  font-synthesis-weight: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ShadCN-like base styles */
+@layer base {
+  * {
+    @apply border-neutral-200;
+  }
+}
